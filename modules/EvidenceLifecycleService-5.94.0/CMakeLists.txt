@@ -1,0 +1,8 @@
+add_library(argus_evidence_lifecycle_service src/EvidenceLifecycleService.cpp)
+target_include_directories(argus_evidence_lifecycle_service PUBLIC include)
+target_link_libraries(argus_evidence_lifecycle_service PUBLIC argus_evidence_artifact_store argus_evidence_access_journal)
+if(BUILD_TESTING)
+  add_executable(EvidenceLifecycleServiceTests tests/EvidenceLifecycleServiceTests.cpp)
+  target_link_libraries(EvidenceLifecycleServiceTests PRIVATE argus_evidence_lifecycle_service argus_finding_repository)
+  add_test(NAME EvidenceLifecycleServiceTests COMMAND EvidenceLifecycleServiceTests)
+endif()

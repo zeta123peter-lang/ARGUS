@@ -1,0 +1,2 @@
+// Native Windows executable icon resource for ARGUS Professional.
+IDI_ICON1 ICON "../assets/branding/argus-icon.ico"

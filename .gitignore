@@ -1,0 +1,35 @@
+# CMake / build outputs
+/build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+.ninja_*
+
+# Generated application data
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# Build et fichiers temporaires
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Testing/
+*.o
+*.a
+*.so
+*.log
+
+# Secrets et configurations locales
+.env
+.env.*
+*.pem
+*.key

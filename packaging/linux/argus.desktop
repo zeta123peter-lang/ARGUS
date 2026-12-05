@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=ARGUS Professional
+StartupWMClass=argus
+Comment=Authorized cybersecurity assessment platform
+Exec=argus
+Icon=argus
+Terminal=false
+Categories=System;Security;Utility;
+StartupNotify=true

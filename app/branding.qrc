@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="/branding">
+    <file alias="argus-icon.png">../assets/branding/argus-icon.png</file>
+  </qresource>
+</RCC>
